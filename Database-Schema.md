@@ -1,3 +1,4 @@
+# MVP Database Schema
 ![Db Schema](https://cdn.discordapp.com/attachments/834283703039033359/942926708607164516/unknown.png)
 
 # Users
