@@ -5,7 +5,7 @@
 ## [Feature List (MVP)](https://github.com/choi-jihoon/capstone/wiki/Feature-List-(MVP))
 List of features needed for the minimum viable product (MVP)
 
-## User Stories
+## [User Stories](https://github.com/choi-jihoon/capstone/wiki/User-Stories)
 List of user stories for each feature
 
 ## Database Schema
