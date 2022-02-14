@@ -31,7 +31,8 @@
 # Bonus
 
 ## 6. Scheduling (Google Calendar API?)
-* Users can CREATE appointments with other users to schedule to meet
+* Users can CREATE appointments on a calendar to schedule to meet for a study group
+* Users can add themselves to the attending list on the appointment (UPDATE)
 * Users can DELETE appointments they've created
 
 ## 7. Images
