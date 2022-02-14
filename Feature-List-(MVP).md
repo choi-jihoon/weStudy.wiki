@@ -25,5 +25,5 @@
 ## 5. Notes
 * User can add (CREATE) notes within a study group they're a part of
 * User can see (READ) all notes that have been posted to a study group they're a part of
-* User can edit (UPDATE) all notes that have been posted to a study group they're a part of (does not have to be note owner)
+* User can edit/contribute to (UPDATE) all notes that have been posted to a study group they're a part of (does not have to be note owner)
 * User can delete (DELETE) notes that they own
