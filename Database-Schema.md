@@ -1,0 +1,40 @@
+# Users
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| id            | integer       | not null, primary key  | 
+| email         | string        | not null, unique  | 
+| username      | string(50)    | not null, unique  |
+| hashedPassword | string       | not null  |
+| image     	| string	| default=defaultImage  |
+
+# Groups
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| id            | integer       | not null, primary key  | 
+| owner_id      | integer       | not null, foreign key  | 
+| group_name    | string        | not null  |
+| description   | string        | not null  |
+| group_image   | string        | default=defaultImage | 
+
+* `owner_id` references `users` table
+
+# Study Groups
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| user_id       | integer       | not null, foreign key  | 
+| group_id      | integer       | not null, foreign key  | 
+
+* many to many join table between users and groups
+* `user_id` references `users` table
+* `group_id` references `groups` table
+
+# Rooms
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| id            | integer       | not null, primary key  | 
+| group_id      | integer       | not null, foreign key  | 
+| user_id       | integer       | not null, foreign key  | 
+| room_name     | string        | not null  | 
+
+* `group_id` references `groups` table
+* `user_id` references `users` table
