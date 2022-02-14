@@ -1,4 +1,4 @@
-![Db Schema](https://cdn.discordapp.com/attachments/834283703039033359/942921181940580372/weStudydbschema.JPG)
+![Db Schema](https://cdn.discordapp.com/attachments/834283703039033359/942926708607164516/unknown.png)
 
 # Users
 | Column Name   | Data Type     | Details |
@@ -51,3 +51,9 @@
 
 * `group_id` references `groups` table
 * `user_id` references `users` table
+
+
+
+# Database Schema with Bonuses
+
+![Db Schema with Bonuses](https://cdn.discordapp.com/attachments/834283703039033359/942926531133587496/unknown.png)
