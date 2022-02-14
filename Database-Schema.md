@@ -40,3 +40,14 @@
 
 * `group_id` references `groups` table
 * `user_id` references `users` table
+
+# Notes
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| id            | integer       | not null, primary key  | 
+| group_id      | integer       | not null, foreign key  | 
+| user_id       | integer       | not null, foreign key  | 
+| note_text     | string        | not null  | 
+
+* `group_id` references `groups` table
+* `user_id` references `users` table
