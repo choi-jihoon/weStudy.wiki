@@ -1,3 +1,5 @@
+![Db Schema](https://cdn.discordapp.com/attachments/834283703039033359/942921181940580372/weStudydbschema.JPG)
+
 # Users
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
