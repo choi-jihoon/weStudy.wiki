@@ -17,3 +17,13 @@
 * User can see (READ) all of rooms in a study group
 * User can edit (UPDATE) rooms that they've created
 * User can remove (DELETE) rooms they've created
+
+## 4. Chat
+* User can add (CREATE) messages that will be sent to all users inside the same room
+* User can see (READ) messages in live time within rooms sent by other users in the room
+
+## 5. Notes
+* User can add (CREATE) notes within a study group they're a part of
+* User can see (READ) all notes that have been posted to a study group they're a part of
+* User can edit (UPDATE) all notes that have been posted to a study group they're a part of (does not have to be note owner)
+* User can delete (DELETE) notes that they own
