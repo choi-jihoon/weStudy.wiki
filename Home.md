@@ -8,7 +8,7 @@ List of features needed for the minimum viable product (MVP)
 ## [User Stories](https://github.com/choi-jihoon/capstone/wiki/User-Stories)
 List of user stories for each feature
 
-## Database Schema
+## [Database Schema](https://github.com/choi-jihoon/capstone/wiki/Database-Schema)
 Schema of the SQLAlchemy database
 
 ## API Documentation
