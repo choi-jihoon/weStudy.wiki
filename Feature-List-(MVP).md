@@ -27,3 +27,8 @@
 * User can see (READ) all notes that have been posted to a study group they're a part of
 * User can edit/contribute to (UPDATE) all notes that have been posted to a study group they're a part of (does not have to be note owner)
 * User can delete (DELETE) notes that they own
+
+## 6. Images
+* User can add (CREATE) images within a study group they're a part of
+* User can see (READ) all images that have been posted to a study group they're a part of
+* User can delete (DELETE) images that they own
