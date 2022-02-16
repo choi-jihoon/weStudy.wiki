@@ -1,5 +1,5 @@
 # MVP Database Schema
-![Db Schema](https://cdn.discordapp.com/attachments/834283703039033359/942926708607164516/unknown.png)
+![Db Schema](https://cdn.discordapp.com/attachments/834283703039033359/943632719185854494/unknown.png)
 
 # Users
 | Column Name   | Data Type     | Details |
@@ -49,8 +49,23 @@
 | group_id      | integer       | not null, foreign key  | 
 | user_id       | integer       | not null, foreign key  | 
 | note_text     | string        | not null  | 
+| created_at     | datetime     | not null  | 
+| updated_at    | datetime     | not null  | 
 
 * `group_id` references `groups` table
+* `user_id` references `users` table
+
+# Chat
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| id            | integer       | not null, primary key  | 
+| room_id      | integer       | not null, foreign key  | 
+| user_id       | integer       | not null, foreign key  | 
+| message       | string        | not null  | 
+| created_at     | datetime     | not null  |
+
+
+* `room_id` references `rooms` table
 * `user_id` references `users` table
 
 
