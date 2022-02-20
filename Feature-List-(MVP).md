@@ -38,11 +38,17 @@
 * Users can DELETE appointments they've created
 * Google Calendar API - User can add events to their Google Calendar through OAuth
 
-## 7. Images
-* Users can add (CREATE) images within a study group they're a part of
-* Users can see (READ) all images that have been posted to a study group they're a part of
-* Users can delete (DELETE) images that they own
+## 7. Albums
+* Users can add (CREATE) albums within a study group they're a part of
+* Users can see (READ) all albums have been created in a study group
+* Users can edit (UPDATE) the title of any album they've created (or the title of any album within a group they own)
+* Users can delete (DELETE) any album they've created (or any album within a group they own)
 
-## 8. Collaborative Whiteboard / Leetcode Problems API
+## 8. Images
+* Users can add (CREATE) images within an album in a study group they're a part of
+* Users can see (READ) all images that have been posted to a study group they're a part of
+* Users can delete (DELETE) images that they own (or any images within an album they own, or any images within a group they own)
+
+## 9. Collaborative Whiteboard / Leetcode Problems API
 * Users in the same study group can interact on a collaborative whiteboard
 * Users can receive a random leetcode problem to work on with another user
