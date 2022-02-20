@@ -2,7 +2,7 @@
 ![Db Schema](https://cdn.discordapp.com/attachments/834283703039033359/943632719185854494/unknown.png)
 
 # MVP Database Schema (with Bonuses)
-![Db Schema with Bonuses](https://cdn.discordapp.com/attachments/834283703039033359/945035684450803712/dbschema.JPG)
+![Db Schema with Bonuses](https://cdn.discordapp.com/attachments/834283703039033359/945102381631283270/dbschema.JPG)
 
 # Users
 | Column Name   | Data Type     | Details |
@@ -93,13 +93,24 @@
 * `attendee_id` references `users` table
 * `group_id` references `groups` table
 
-# Image
+# Album
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
 | group_id      | integer       | not null, foreign key  | 
 | user_id       | integer       | not null, foreign key  | 
-| study_image   | string        | not null  | 
+| title         | string        | not null  | 
 
 * `user_id` references `users` table
 * `group_id` references `groups` table
+
+# Image
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| id            | integer       | not null, primary key  | 
+| album_id      | integer       | not null, foreign key  | 
+| user_id       | integer       | not null, foreign key  | 
+| study_image   | string        | not null  | 
+
+* `user_id` references `users` table
+* `album_id` references `albums` table
