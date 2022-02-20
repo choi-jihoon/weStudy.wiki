@@ -30,10 +30,13 @@
 
 # Bonus
 
-## 6. Scheduling (Google Calendar API?)
-* Users can CREATE appointments on a calendar to schedule to meet for a study group
-* Users can add themselves to the attending list on the appointment (UPDATE)
+## 6. Events (Google Calendar API)
+* Users can CREATE events for a study group
+* Users can see (READ) all events for a study group
+* Users can add themselves to the attending list on the event (UPDATE) or take themselves off of the attending list
+* Users can edit (UPDATE) the event
 * Users can DELETE appointments they've created
+* Google Calendar API - User can add events to their Google Calendar through OAuth
 
 ## 7. Images
 * Users can add (CREATE) images within a study group they're a part of
