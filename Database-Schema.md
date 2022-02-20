@@ -1,6 +1,9 @@
 # MVP Database Schema
 ![Db Schema](https://cdn.discordapp.com/attachments/834283703039033359/943632719185854494/unknown.png)
 
+# MVP Database Schema (with Bonuses)
+![Db Schema with Bonuses](https://cdn.discordapp.com/attachments/834283703039033359/945035684450803712/dbschema.JPG)
+
 # Users
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
@@ -50,7 +53,6 @@
 | user_id       | integer       | not null, foreign key  | 
 | note_text     | string        | not null  | 
 | created_at     | datetime     | not null  | 
-| updated_at    | datetime     | not null  | 
 
 * `group_id` references `groups` table
 * `user_id` references `users` table
@@ -64,12 +66,40 @@
 | message       | string        | not null  | 
 | created_at     | datetime     | not null  |
 
-
 * `room_id` references `rooms` table
 * `user_id` references `users` table
 
+# Event
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| id            | integer       | not null, primary key  | 
+| group_id      | integer       | not null, foreign key  | 
+| user_id       | integer       | not null, foreign key  | 
+| summary       | string        | not null  | 
+| description   | string        | not null  | 
+| start_time    | datetime     | not null  |
+| end_time      | datetime     | not null  |
 
+* `group_id` references `groups` table
+* `user_id` references `users` table
 
-# Database Schema with Bonuses
+# EventAttendees
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| attendee_id   | integer       | not null, foreign key  | 
+| event_id      | integer       | not null, foreign key  | 
 
-![Db Schema with Bonuses](https://cdn.discordapp.com/attachments/834283703039033359/942926531133587496/unknown.png)
+* many to many join table between users and groups
+* `attendee_id` references `users` table
+* `group_id` references `groups` table
+
+# Image
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| id            | integer       | not null, primary key  | 
+| group_id      | integer       | not null, foreign key  | 
+| user_id       | integer       | not null, foreign key  | 
+| study_image   | string        | not null  | 
+
+* `user_id` references `users` table
+* `group_id` references `groups` table
