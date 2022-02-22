@@ -1,7 +1,4 @@
 # MVP Database Schema
-![Db Schema](https://cdn.discordapp.com/attachments/834283703039033359/943632719185854494/unknown.png)
-
-# MVP Database Schema (with Bonuses)
 ![Db Schema with Bonuses](https://cdn.discordapp.com/attachments/834283703039033359/945102381631283270/dbschema.JPG)
 
 # Users
