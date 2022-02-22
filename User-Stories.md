@@ -17,6 +17,7 @@
 - D: As a logged in user, I want to be able to delete study groups that I've created.
 - As a logged in user, I want to be able to add other users to groups I am a part of.
 - As a logged in user, I want to be able to leave groups that I am a part of that I do not own.
+- As the owner of a group, I want to be able to remove users from the group that I own.
 
 
 # Rooms
