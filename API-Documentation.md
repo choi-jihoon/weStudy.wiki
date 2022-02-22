@@ -51,4 +51,4 @@ This web app uses the following API routes.
 
 ## Images
 * `POST /api/images/`
-* `DELETE `/api/images/:imageId`
+* `DELETE /api/images/:imageId`
