@@ -1,7 +1,7 @@
 # MVP Database Schema
 ![Db Schema with Bonuses](https://cdn.discordapp.com/attachments/834283703039033359/945102381631283270/dbschema.JPG)
 
-# Users
+# User
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
@@ -10,7 +10,7 @@
 | hashedPassword | string       | not null  |
 | image     	| string	| default=defaultImage  |
 
-# Groups
+# Group
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
@@ -21,7 +21,7 @@
 
 * `owner_id` references `users` table
 
-# Study Groups
+# Study Group
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | user_id       | integer       | not null, foreign key  | 
@@ -31,7 +31,7 @@
 * `user_id` references `users` table
 * `group_id` references `groups` table
 
-# Rooms
+# Room
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
@@ -42,7 +42,7 @@
 * `group_id` references `groups` table
 * `user_id` references `users` table
 
-# Notes
+# Note
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
@@ -80,7 +80,7 @@
 * `group_id` references `groups` table
 * `user_id` references `users` table
 
-# EventAttendees
+# EventAttendee
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | attendee_id   | integer       | not null, foreign key  | 
