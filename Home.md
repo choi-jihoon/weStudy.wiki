@@ -1,6 +1,6 @@
 # Welcome to the weStudy wiki!
 
-**weStudy** is an app that allows you to organize study groups, chat rooms within study groups, and create and share notes.
+**weStudy** is an app that allows you to create and join study groups, chat with other users, and share notes, events, and images.
 
 ## [Feature List (MVP)](https://github.com/choi-jihoon/capstone/wiki/Feature-List-(MVP))
 List of features needed for the minimum viable product (MVP)
