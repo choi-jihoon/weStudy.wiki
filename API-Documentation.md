@@ -9,7 +9,7 @@ This web app uses the following API routes.
 * `GET /api/unauthorized`
 
 ## Users
-* `PUT /ap/users/:userId`
+* `PUT /api/users/:userId`
 
 ## Groups
 * `GET /api/groups/`
