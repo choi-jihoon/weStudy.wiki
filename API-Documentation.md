@@ -4,9 +4,9 @@ This web app uses the following API routes.
 ## Authentication
 * `GET /api/auth/`
 * `POST /api/auth/login`
-* `GET /api/logout`
+* `GET /api/auth/logout`
 * `POST /api/auth/signup`
-* `GET /api/unauthorized`
+* `GET /api/auth/unauthorized`
 
 ## Users
 * `PUT /api/users/:userId`
