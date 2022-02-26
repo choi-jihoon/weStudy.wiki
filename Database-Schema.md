@@ -1,5 +1,5 @@
 # MVP Database Schema
-![Db Schema with Bonuses](https://cdn.discordapp.com/attachments/834283703039033359/945102381631283270/dbschema.JPG)
+![Db Schema with Bonuses](https://cdn.discordapp.com/attachments/834283703039033359/947210111175245905/unknown.png)
 
 # User
 | Column Name   | Data Type     | Details |
@@ -111,3 +111,12 @@
 
 * `user_id` references `users` table
 * `album_id` references `albums` table
+
+# ActiveParticipants
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| room_id      | integer       | not null, foreign key  | 
+| user_id       | integer       | not null, foreign key  | 
+
+* `user_id` references `users` table
+* `room_id` references `rooms` table
